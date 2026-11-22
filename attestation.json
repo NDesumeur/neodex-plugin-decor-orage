@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.decororage",
+  "repo": "NDesumeur/neodex-plugin-decor-orage",
+  "version": "1.0.0",
+  "sha256": "570aeb20aab936566a29fdb737b041cbdd8c0a5de5f1f05df4bc6746f5161b30",
+  "approvedAt": "2026-11-22T19:05:25.740Z",
+  "neobase": ">=4.1.0",
+  "signature": "bY7p7pa2mY3EpLgGXR7i3zThAoUE7oEZimU1q4I0kmSAjXctohgkK0k8egHjg1M1gb+jNUS9t7lwKnYpcpbUDw=="
+}
